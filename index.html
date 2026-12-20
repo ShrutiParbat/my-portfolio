@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="#home" class="logo">
+                <img src="images/logo.png" alt="Shruti Portfolio Logo">
+            </a>
+        
+            <button class="menu-toggle" id="menuToggle"
+                    aria-label="Open navigation menu"
+                    aria-expanded="false">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home"><i class="fa-solid fa-house"></i> Home</a></li>
+                <li><a href="#about"><i class="fa-solid fa-user"></i> About</a></li>
+                <li><a href="#skills"><i class="fa-solid fa-code"></i> Skills</a></li>
+                <li><a href="#projects"><i class="fa-solid fa-laptop-code"></i> Projects</a></li>
+                <li><a href="#education"><i class="fa-solid fa-graduation-cap"></i> Education</a></li>
+                <li><a href="#certificates"><i class="fa-solid fa-award"></i> Certificates</a></li>
+                <li><a href="#contact"><i class="fa-solid fa-envelope"></i> Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section id="home">
+            <div class="home-container">
+        
+                <div class="home-text">
+                    <p class="home-greeting">HELLO, I'M</p>
+        
+                    <h1>Shruti Parbat</h1>
+        
+                    <h2>MERN Stack Developer</h2>
+        
+                    <p>
+                        I am a BCA graduate and MERN Stack developer
+                        who enjoys building responsive and user-friendly
+                        web applications using modern technologies.
+                    </p>
+        
+                    <div class="home-buttons">
+                        <a href="#projects" class="home-btn">
+                            <i class="fa-solid fa-laptop-code"></i>
+                            View Projects
+                        </a>
+        
+                        <a href="https://github.com/ShrutiParbat"
+                           class="home-btn github-btn"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            <i class="fa-brands fa-github"></i>
+                            GitHub Profile
+                        </a>
+                    </div>
+                </div>
+        
+                <div class="home-image">
+                    <img src="images/profile.png"
+                         alt="Shruti Parbat - MERN Stack Developer">
+                </div>
+        
+            </div>
+        </section>
+        <section id="about">
+            <h2><i class="fa-solid fa-user"></i> About Me</h2>
+        
+            <p>
+                I am a BCA graduate and a MERN Stack Developer
+                who is passionate about building modern web applications.
+                I have completed my MERN Stack training and developed
+                projects to gain practical experience.
+            </p>
+        
+            <p>
+                My technical skills include HTML, CSS, JavaScript,
+                React.js, Node.js, Express.js, MongoDB, and SQL.
+                I also have experience working with REST APIs,
+                JWT authentication, and bcrypt password hashing.
+            </p>
+        
+            <p>
+                I am looking for a fresher opportunity where I can
+                apply my skills, learn from experienced developers,
+                and contribute to real-world projects.
+            </p>
+        </section>
+        <section id="skills">
+            <h2><i class="fa-solid fa-code"></i> My Technical Skills</h2>
+        
+            <div class="skills-container">
+        
+              
+                <div class="skill-card">
+                    <i class="fa-brands fa-html5"></i>
+                    <span>HTML5</span>
+                </div>
+        
+                <div class="skill-card">
+                    <i class="fa-brands fa-css3-alt"></i>
+                    <span>CSS3</span>
+                </div>
+        
+                <div class="skill-card">
+                    <i class="fa-brands fa-js"></i>
+                    <span>JavaScript</span>
+                </div>
+        
+                <div class="skill-card">
+                    <i class="fa-brands fa-react"></i>
+                    <span>React.js</span>
+                </div>
+        
+                <div class="skill-card">
+                    <i class="fa-brands fa-bootstrap"></i>
+                    <span>Bootstrap</span>
+                </div>
+        
+             
+                <div class="skill-card">
+                    <i class="fa-brands fa-node-js"></i>
+                    <span>Node.js</span>
+                </div>
+        
+                <div class="skill-card">
+                    <i class="fa-solid fa-server"></i>
+                    <span>Express.js</span>
+                </div>
+             
+                <div class="skill-card">
+                    <i class="fa-solid fa-database"></i>
+                    <span>MongoDB</span>
+                </div>
+        
+                <div class="skill-card">
+                    <i class="fa-solid fa-database"></i>
+                    <span>SQL</span>
+                </div>
+        
+                <div class="skill-card">
+                    <i class="fa-brands fa-git-alt"></i>
+                    <span>Git</span>
+                </div>
+        
+                <div class="skill-card">
+                    <i class="fa-brands fa-github"></i>
+                    <span>GitHub</span>
+                </div>
+        
+                <div class="skill-card">
+                    <i class="fa-solid fa-laptop-code"></i>
+                    <span>VS Code</span>
+                </div>
+          <div class="skill-card">
+                    <i class="fa-solid fa-code"></i>
+                    <span>C Programming</span>
+                </div>
+        
+            </div>
+        </section>
+
+        <section id="projects">
+            <h2><i class="fa-solid fa-laptop-code"></i> My Projects</h2>
+        
+            <p class="projects-intro">
+                Here are some projects I have developed using my technical skills.
+            </p>
+        
+            <div class="projects-container">
+        
+                <!-- Project 1: AI Image Description -->
+                <div class="project-card">
+                    <h3>
+                        <i class="fa-solid fa-image"></i>
+                        AI Image Description
+                    </h3>
+        
+                    <p>
+                        An AI-powered web application that generates
+                        descriptions of uploaded images using the Gemini API.
+                    </p>
+        
+                    <p class="project-tech">
+                        React.js | Node.js | Express.js | Gemini API
+                    </p>
+        
+                    <a href="https://github.com/ShrutiParbat/AI-Image-Description"
+                       class="project-btn"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        <i class="fa-brands fa-github"></i>
+                        View Project
+                    </a>
+                </div>
+        
+                <!-- Project 2: Node Express JWT Auth -->
+                <div class="project-card">
+                    <h3>
+                        <i class="fa-solid fa-shield-halved"></i>
+                        Node Express JWT Auth
+                    </h3>
+        
+                    <p>
+                        A user authentication system with registration,
+                        login, password hashing and JWT-based authentication.
+                    </p>
+        
+                    <p class="project-tech">
+                        Node.js | Express.js | MongoDB | JWT | bcrypt
+                    </p>
+        
+                    <a href="https://github.com/ShrutiParbat/node-express-jwt-auth"
+                       class="project-btn"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        <i class="fa-brands fa-github"></i>
+                        View Project
+                    </a>
+                </div>
+        
+            </div>
+        </section>
+        <section id="education">
+            <h2><i class="fa-solid fa-graduation-cap"></i> Education</h2>
+        
+            <div class="education-card">
+                <h3>Bachelor of Computer Applications (BCA)</h3>
+                <p>SMBST College, Sangamner | 2026</p>
+            </div>
+        
+            <div class="education-card">
+                <h3>MERN Stack Development Training</h3>
+                <p>
+                    Fortune Cloud Technology
+                </p>
+                <p>
+                    Completed practical training in MongoDB, Express.js,
+                    React.js, and Node.js.
+                </p>
+            </div>
+        </section>
+        <section id="certificates">
+            <h2><i class="fa-solid fa-award"></i> My Certificates</h2>
+        
+            <p class="certificates-intro">
+                My professional certificates and achievements will be displayed here.
+            </p>
+        
+            <div class="certificate-card">
+                <i class="fa-solid fa-certificate certificate-icon"></i>
+                <h3>Certificates Coming Soon</h3>
+                <p>
+                    I am continuously learning and improving my technical skills.
+                    My certificates will be added here once they are available.
+                </p>
+            </div>
+        </section>
+        <section id="contact">
+            <h2><i class="fa-solid fa-address-book"></i> Contact Me</h2>
+        
+            <p>
+                I am open to fresher opportunities in MERN Stack Development
+                and other suitable IT roles. Feel free to contact me.
+            </p>
+        
+            <div class="contact-card">
+        
+                <p>
+                    <i class="fa-solid fa-envelope"></i>
+                    <a href="mailto:shrutiparbat29@gmail.com" class="social-link">
+                        shrutiparbat29@gmail.com
+                    </a>
+                </p>
+        
+                <p>
+                    <i class="fa-solid fa-phone"></i>
+                    <a href="tel:+919730875433" class="social-link">
+                        +91 9730875433
+                    </a>
+                </p>
+        
+                <p>
+                    <i class="fa-solid fa-location-dot"></i>
+                    Pune, Maharashtra, India
+                </p>
+        
+                <p>
+                    <i class="fa-brands fa-linkedin"></i>
+                    <a href="https://www.linkedin.com/in/shruti-santosh-parbat-17135034a/"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="social-link">
+                        LinkedIn Profile
+                    </a>
+                </p>
+        
+                <p>
+                    <i class="fa-brands fa-github"></i>
+                    <a href="https://github.com/ShrutiParbat"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="social-link">
+                        GitHub Profile
+                    </a>
+                </p>
+        
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 Shruti. All rights reserved.</p>
+    </footer>
+    <script src="script.js" defer></script>
+</body>
+</html>
